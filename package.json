@@ -1,0 +1,44 @@
+{
+    "name": "global-twitch-emotes",
+    "version": "1.7.0",
+    "description": "twitch emote parser",
+    "main": "build.js",
+    "scripts": {
+        "build": "node build",
+        "eslint": "eslint src",
+        "test": "node test"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/melalawi/GlobalTwitchEmotes.git"
+    },
+    "author": "melalawi",
+    "license": "SEE LICENSE IN Readme.MD",
+    "bugs": {
+        "url": "https://github.com/melalawi/GlobalTwitchEmotes/issues"
+    },
+    "homepage": "https://github.com/melalawi/GlobalTwitchEmotes#readme",
+    "devDependencies": {
+        "browserify": "^17.0.0",
+        "chai": "^4.3.10",
+        "clean-css": "^5.3.3",
+        "clone": "^2.1.2",
+        "compression": "^1.7.4",
+        "extend": "^3.0.2",
+        "file-saver": "^1.3.8",
+        "fs-extra": "^11.2.0",
+        "jquery": "^3.7.1",
+        "jsdom": "^23.0.1",
+        "mocha": "^10.2.0",
+        "multistream": "^2.1.1",
+        "promise": "^8.3.0",
+        "pug": "^3.0.2",
+        "rewire": "^7.0.0",
+        "stripify": "^6.0.0",
+        "stylus": "^0.62.0",
+        "tslib": "^2.6.2",
+        "uglifyify": "^5.0.2",
+        "uniq": "^1.0.1",
+        "zip-folder": "^1.0.0"
+    }
+}

@@ -1,0 +1,15 @@
+.subpanel#customEmotesSubpanel
+    strong
+        div Custom Emotes
+
+    label.inline
+        input(type='checkbox' id='customEmotesCheckbox')
+        | Enable Custom Emotes
+    .tooltipTrigger(data-tooltip-html='#CustomEmotesTooltipHTML') ?
+
+    input.fileBrowser#emoteBrowser(type='file', accept='image/*')
+    table#customEmotesList
+
+    #CustomEmotesTooltipHTML.tooltipHTML You can assign your own custom emotes for Global Twitch Emotes to render by adding entries to the table below. All emotes larger than 80x80 pixels will automatically be scaled down.
+        br
+        | Maximum file size per emote: 1MB
